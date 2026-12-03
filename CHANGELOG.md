@@ -5,6 +5,15 @@ All notable changes to OpenBattery are listed here. The format follows
 [Semantic Versioning](https://semver.org). A release tag is `<version>+<build>`:
 `1.3.0+4` ships version 1.3.0, build 4, to TestFlight and GitHub Releases.
 
+## [1.4.0] - 2026-12-02
+
+### Changed
+
+- The release tooling moved to fastlane 2.242.0. The apps themselves are
+  unchanged from 1.3.0. ([#20](https://github.com/Im-Fran/openbattery/pull/20),
+  [#21](https://github.com/Im-Fran/openbattery/pull/21),
+  [#23](https://github.com/Im-Fran/openbattery/pull/23))
+
 ## [1.3.0] - 2026-10-18
 
 ### Added
@@ -69,6 +78,7 @@ The first tagged release.
 - The notarized Mac app is published as a DMG on GitHub Releases.
   ([#12](https://github.com/Im-Fran/openbattery/pull/12))
 
+[1.4.0]: https://github.com/Im-Fran/openbattery/compare/1.3.0+4...1.4.0+4
 [1.3.0]: https://github.com/Im-Fran/openbattery/compare/1.2.0+3...1.3.0+4
 [1.2.0]: https://github.com/Im-Fran/openbattery/compare/1.1.0+2...1.2.0+3
 [1.1.0]: https://github.com/Im-Fran/openbattery/releases/tag/1.1.0+2
