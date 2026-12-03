@@ -78,7 +78,7 @@ The first tagged release.
 - The notarized Mac app is published as a DMG on GitHub Releases.
   ([#12](https://github.com/Im-Fran/openbattery/pull/12))
 
-[1.4.0]: https://github.com/Im-Fran/openbattery/compare/1.3.0+4...1.4.0+4
+[1.4.0]: https://github.com/Im-Fran/openbattery/compare/1.3.0+4...1.4.0+5
 [1.3.0]: https://github.com/Im-Fran/openbattery/compare/1.2.0+3...1.3.0+4
 [1.2.0]: https://github.com/Im-Fran/openbattery/compare/1.1.0+2...1.2.0+3
 [1.1.0]: https://github.com/Im-Fran/openbattery/releases/tag/1.1.0+2
